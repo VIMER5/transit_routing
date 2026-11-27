@@ -17,7 +17,7 @@
     "lknpd.nalog.ru": "213.24.64.181"
   },
   "RouteOrder": "block-direct-proxy",
-  "DirectSites": ["geosite:private", "geosite:category-ru"],
+  "DirectSites": ["geosite:private", "geosite:category-ru", "geosite:steam"],
   "DirectIp": ["geoip:private", "geoip:ru"],
   "ProxySites": [],
   "ProxyIp": [],
