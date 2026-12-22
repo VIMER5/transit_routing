@@ -19,7 +19,7 @@
   "RouteOrder": "block-direct-proxy",
   "DirectSites": ["geosite:private", "geosite:category-ru", "geosite:steam"],
   "DirectIp": ["geoip:private", "geoip:ru"],
-  "ProxySites": [],
+  "ProxySites": ["domain:ds.transit-lab.site", "domain:dw.transit-lab.site"],
   "ProxyIp": [],
   "BlockSites": ["geosite:category-ads-all"],
   "BlockIp": [],
